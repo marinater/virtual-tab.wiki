@@ -1,1 +1,7 @@
-Welcome to the virtual-tab blog!
+# Blog
+
+## Blog Post 1
+
+## Blog Post 2
+
+## Blog Post 3
