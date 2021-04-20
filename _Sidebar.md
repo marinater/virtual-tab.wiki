@@ -1,3 +1,4 @@
+<a href='./Home'> Home </a>
 <details>
     <summary> Blogs </summary>
     <ul>
