@@ -42,5 +42,20 @@ None
 
 ***
 
-Written by Samarth Patel
+## Status Update 3
 
+### What I worked on
+
+After being able to track pen coordinates, the next step was to create a way to define tablet boundaries. These boundaries provide a frame of reference so that I can create a mapping between the real world and screen coordinates. The simplest solution here is to have the user "enter" in the four corners of their tablet area by moving the stylus to a corner of their desired tablet and pressing enter. After pressing enter four times, it uses those four points to calculate a homography matrix, which is used to map points in the image to screen coordinates. I have a demo of this successfully working [on Google Drive](https://drive.google.com/file/d/14MM0zOjTAaqYq1UmtHAErXTJuMLs-Bj_/view?usp=sharing)
+
+### What I will work on next time
+
+I will get use the screen coordinates that I've calculated to actually move the mouse
+
+### Blockers
+
+None
+
+------
+
+Written by Samarth Patel
