@@ -16,5 +16,5 @@
         </li>
     </ul>
 </details>
-<a href='./Status Updates'> Status Updates </a>
+<a href='./Status Updates'> Status Updates </a><br>
 <a href='./Learning Path'> Learning Path </a>
