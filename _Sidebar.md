@@ -11,7 +11,4 @@
             <a href='./Blog Post 3'> High Level Project Architecture </a>
         </li>
     </ul>
-
-
-
 </details>
