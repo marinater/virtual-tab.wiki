@@ -1,8 +1,4 @@
-<ul>
-  <li>Top level page
-    <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
-    </ul>
-</li>
-</ul>
+<details>
+    <summary> Blogs
+    <a href='./Blog'>How we implemented real time pen tracking</a>
+</details>
