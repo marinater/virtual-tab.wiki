@@ -75,3 +75,7 @@ As mentioned before, we want to find the largest connected component. Since the 
 ```
 
 The most important thing to note is that `stats[0]` will always be the background of the image. After all, the black background pixels in our image are connected component as well. The code becomes slightly more complicated in order to ignore this first row of stats.
+
+***
+
+Written by Samarth Patel
