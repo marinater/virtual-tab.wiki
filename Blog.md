@@ -1,6 +1,4 @@
-# Blog
-
-## How we do realtime pen tracking
+# How we do realtime pen tracking
 
 This blog post focuses on how we retrieve image coordinates of the pen in each frame the webcam gives us. This is an interesting image processing problem that can be solved in many different ways depending on what assumptions you can make. Some things we considered were
 
@@ -8,7 +6,7 @@ This blog post focuses on how we retrieve image coordinates of the pen in each f
 - How fast does the algorithm have to be? There are several bottlenecks when it comes to processing real time camera feeds. However, the most crushing bottleneck is the camera itself, since cameras have maximum frame rates. No matter how fast our algorithm is, we can't produce tracking output faster than the rate the camera gives us a picture to process. For most webcams, this is 30fps, which gives us a maximum of 33.3ms per frame. Going any slower means that the kernel is dropping frames without us processing and producing better results them
 - How hard will it be to implement? One thing to note is that we are new to computer vision, so it would be ideal to have as simple a solution as possible without compromising the quality of the tracking.
 
-### The Pipeline: Preprocessing frames
+## The Pipeline: Preprocessing frames
 
 ```
 		# process.py
@@ -55,7 +53,7 @@ image_thresh = cv2.morphologyEx(image_thresh, cv2.MORPH_OPEN, np.ones((5,5), np.
 
 This performs a morphological open operation. You can certainly look this up to get the exact details of what a convolution operation is and how it works, but the overall idea here is to remove small noisy areas of the image. More or less, any white regions in the image that are smaller than, in this case, 5px will get replaced by all black. We remove these regions because they are most certainly not our pen and we want as clean of an image as possible before trying to figure out what *is* our pen.
 
-### The Pipeline: Extracting connected components
+## The Pipeline: Extracting connected components
 
 ```
 count, labeled, stats, centroids = cv2.connectedComponentsWithStats(image_thresh, 4, cv2.CV_32S)
@@ -79,7 +77,6 @@ As mentioned before, we want to find the largest connected component. Since the 
 
 The most important thing to note is that `stats[0]` will always be the background of the image. After all, the black background pixels in our image are connected component as well. The code becomes slightly more complicated in order to ignore this first row of stats.
 
-## Image Homography: Mapping from image coordinates to screen coordinates
+# Image Homography: Mapping from image coordinates to screen coordinates
 
-## High Level Architecture
-
+# High Level Architecture
