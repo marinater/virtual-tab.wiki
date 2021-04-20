@@ -15,3 +15,4 @@
         </li>
     </ul>
 </details>
+<a href='./Status Updates'> Status Updates </a>
