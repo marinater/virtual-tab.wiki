@@ -10,5 +10,8 @@
         <li>
             <a href='./Blog Post 3'> High Level Project Architecture </a>
         </li>
+        <li>
+            <a href='./Blog Post 4'> Impact of Google v. Oracle on OSS </a>
+        </li>
     </ul>
 </details>
