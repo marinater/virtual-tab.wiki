@@ -58,4 +58,20 @@ None
 
 ------
 
+## Status Update 4
+
+### What I worked on
+
+Today I got the mouse to actually move using the screen coordinates I now calculate. This works, but I am not very happy with the performance of the mouse library. Without moving the mouse, the program runs at roughly 30fps, being totally capped by the webcam's frame rate. However, with the mouse control on, the program drops to roughly 12fps. While workable, this is not ideal because it makes the mouse control feel much choppier than it could be. Regardless, I have a working demo [on Google Drive](https://drive.google.com/file/d/1Y2s656STp0rMRIdquLLErJcvbzwrqZyF/view?usp=sharing)
+
+### What I will work on next time
+
+Find alternative mouse library that does not drop performance so significantly
+
+### Blockers
+
+None
+
+------
+
 Written by Samarth Patel
