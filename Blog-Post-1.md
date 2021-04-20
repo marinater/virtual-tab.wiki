@@ -8,11 +8,10 @@ This blog post focuses on how we retrieve image coordinates of the pen in each f
 ## The Pipeline: Preprocessing frames
 
 ```
-		# process.py
-		image_in = io.get_frame()
-    image_hsv = cv2.cvtColor(image_in, cv2.COLOR_BGR2HSV)
-    image_thresh = cv2.inRange(image_hsv, params.thresh_pen_min, params.thresh_pen_max)
-    image_thresh = cv2.morphologyEx(image_thresh, cv2.MORPH_OPEN, np.ones((5,5), np.uint8))
+image_in = io.get_frame()
+image_hsv = cv2.cvtColor(image_in, cv2.COLOR_BGR2HSV)
+image_thresh = cv2.inRange(image_hsv, params.thresh_pen_min, params.thresh_pen_max)
+image_thresh = cv2.morphologyEx(image_thresh, cv2.MORPH_OPEN, np.ones((5,5), np.uint8))
 ```
 
 The first part of the pipeline concerns itself with
@@ -23,13 +22,13 @@ The first part of the pipeline concerns itself with
 Lets break the code in `process.py` line by line:
 
 ```
-    image_in = io.get_frame()
+image_in = io.get_frame()
 ```
 
 Using our wrapper class, get a single frame from the camera. This will return a numpy matrix with three dimensions. The row and column axis represent the height and width or the image. The third axis represents the different channels that make up a color image. The meaning of each channel is different based on the color space being used. In our case, the get_frame function returns an image in BGR colorspace, so `image_in[:, :, 0]` represents the blue channel, `image_in[:, :, 1]` represents the green channel and `image_in[:, :, 2]` represents the red channel. A side effect of this wrapper function is that it also starts a timer that we use to keep track of fps.
 
 ```
-    image_hsv = cv2.cvtColor(image_in, cv2.COLOR_BGR2HSV)
+image_hsv = cv2.cvtColor(image_in, cv2.COLOR_BGR2HSV)
 ```
 
 The next step is to convert to HSV color space. HSV will make it much easier to identify the green pen cap in our image. The reason for this becomes more apparent when considering the meaning of each channel
@@ -69,9 +68,9 @@ While interesting, we don't really care about this returned label matrix too muc
 As mentioned before, we want to find the largest connected component. Since the stats are numpy arrays, we can do this really easily.
 
 ```
-    if count > 1:
-        largest_label = np.argmax(stats[1:, cv2.CC_STAT_AREA]) + 1
-        pen_center = centroids[largest_label]
+if count > 1:
+    largest_label = np.argmax(stats[1:, cv2.CC_STAT_AREA]) + 1
+    pen_center = centroids[largest_label]
 ```
 
 The most important thing to note is that `stats[0]` will always be the background of the image. After all, the black background pixels in our image are connected component as well. The code becomes slightly more complicated in order to ignore this first row of stats.
