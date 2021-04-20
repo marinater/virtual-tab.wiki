@@ -1,4 +1,4 @@
-# How we do realtime pen tracking
+# Blog Post #1: How we do realtime pen tracking
 
 This blog post focuses on how we retrieve image coordinates of the pen in each frame the webcam gives us. This is an interesting image processing problem that can be solved in many different ways depending on what assumptions you can make. Some things we considered were
 
