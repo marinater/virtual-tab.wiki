@@ -61,7 +61,7 @@ To recap, we left off in the previous step with a black and white image. Pixels 
 
 The way we implement this is by using `connectedComponentsWithStats`. What this functions does is first produce a new 1 channel image. Each pixel in this image is assigned a value called its label. These labels signify which group of *connected* pixels it is part of.
 
-## The Pipeline: Identifying the pen
+# The Pipeline: Identifying the pen
 
 While interesting, we don't really care about this returned label matrix too much. In our case, that is just a step OpenCV has to do internally to get to what we really want, which is the stats and centroids.
 
