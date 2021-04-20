@@ -6,12 +6,41 @@
 
 By mid semester, we finalized our project idea, goals, and set up an empty repository. At this point, we had spent considerable time discussing different ideas and narrowing our general interest in Computer Vision down to a concrete project proposal.
 
+------
+
 ## Status Update 1
+
+### What I worked on
 
 Did initial work setting up the repository and decided on the best way to structure the code. In the end, I decided on having a root level `app.py` file that would pull from 2 packages as necessary: `core`, `server`. At the moment, the server package is mostly empty, but the intent is that at some point we can build a UI with something more UI friendly than Python and bridge to the processing code with a locally hosted server.
 
 After laying the groundwork, I did some work on the image processing pipeline. After installing OpenCV and Numpy, I wrote code that retrieves images from the camera and displays them in a matplotlib window. One thing to note is that I had to explicitly get permissions for the Terminal app through System Preferences, so it would be worth finding out how to automate this.
 
+### What I will work on next time
+
+Start work on tracking the pen
+
+### Blockers
+
+None
+
+------
+
+## Status Update 2
+
+### What I worked on
+
+At this point, I've created several abstractions to make working with the images much easier. I also did some work to automatically add a FPS counter to the displayed images based on how long it takes you to request frames. After this, I worked on tracking the pen tip. The goal is to take an input image and extract the x and y coordinates of the pen tip. I got this successfully working and have a demo of it [on Google Drive](https://drive.google.com/file/d/14illV0ajU8f7uxzA7wYorXHfnm_FDVag/view?usp=sharing)
+
+### What I will work on next time
+
+Work on creating a system of defining the tablet's bounding area
+
+### Blockers
+
+None
+
 ***
 
 Written by Samarth Patel
+
