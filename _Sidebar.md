@@ -15,7 +15,7 @@
             <a href='./Blog Post 4'> Impact of Google v. Oracle on OSS </a>
         </li>
         <li>
-            <a href='./Blog Post 5'> Did MongoDB have every right to change their license, or were they usurping developer's rights? </a>
+            <a href='./MongoDB-Licensing'> MongoDB Licensing </a>
         </li>
     </ul>
 </details>
