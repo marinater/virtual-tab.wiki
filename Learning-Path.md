@@ -1,6 +1,6 @@
 Over the course of this project, we learned a lot about image processing with OpenCV and Numpy.
 
-## OpenCV Learning Path
+## OpenCV
 
 The most helpful documentation that I've come across is a [library overview found on the official opencv docs](https://docs.opencv.org/master/d7/da8/tutorial_table_of_content_imgproc.html). There are several modules that are bundled with OpenCV, but I found that the `imgproc` documentation goes over the fundamentals of image processing really well and gives you a good understanding of some operations used to extract information from images.
 
