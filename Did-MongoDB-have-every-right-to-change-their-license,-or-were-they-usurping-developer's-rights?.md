@@ -4,4 +4,4 @@ A massive change was that everyone using MongoDB had pretty much no choice but t
 
 In the end, it all boils down to where you think the intellectual property of code lies. If you started a company with the intent of having an open-source code base, but later decided it was in the company's best interests to privatize your code (or even just some of it), should you be able to do that? Or, on the other hand, if you contributed to an open source service expecting it to stay that way, only to later find out the company pivoted with plans to expropriate all code in their repository, should they be allowed to do that?
 
-[Source](https://github.com/Colton-Zecca/open-source-software/wiki/Did-MongoDB-have-every-right-to-change-their-license,-or-were-they-usurping-developer's-rights%3F)
+[Original Post](https://github.com/Colton-Zecca/open-source-software/wiki/Did-MongoDB-have-every-right-to-change-their-license,-or-were-they-usurping-developer's-rights%3F)
