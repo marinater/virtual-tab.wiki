@@ -1,4 +1,5 @@
-<a href='./Home'> Home </a>
+<a href='./Home'> Home </a><br>
+<a href='./Initial-Project-Ideation,-Planning,-and-Milestones-(As-of-3-9)'> Initial Project Proposal </a>
 <details>
     <summary> Blogs </summary>
     <ul>
