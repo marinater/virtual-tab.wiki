@@ -43,7 +43,6 @@ A personal goal for us is to also become more familiar with OpenCV, a really pop
 - Application touch-up and fine tuning
 - Create and rehearse a project demo and final presentation
 
-
 ***
 
 Written by Colton Zecca
